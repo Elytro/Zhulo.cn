@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <!-- 必须的 meta 标签 -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>侏罗纪官网，百度贴吧微信群</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="/favicon.ico">
+  <!-- Meta tags -->
+  <meta name="keywords" content="百度贴吧,贴吧吧主,吧主申请,超级会员,贴吧会员,侏罗纪公园,侏罗纪官网">
+  <meta name="description" content="侏罗纪(www.zhulo.com)是百度贴吧综合服务平台,贴吧,百度贴吧,贴吧吧主,吧主申请,超级会员">
+  <!-- Open Graph -->
+  <meta property="og:title" content="侏罗纪官网，百度贴吧微信群">
+  <meta property="og:type" content="WebSite">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://www.zhulo.com/">
+  <meta property="og:image" content="https://apps.qtimg.com/design/842042251108ee58.png">
+  <meta property="og:description" content="侏罗纪(www.zhulo.com)是百度贴吧综合服务平台,贴吧,百度贴吧,贴吧吧主,吧主申请,超级会员">
+  <meta property="og:site_name" content="侏罗纪贴吧">
+  <!-- Bootstrap 的 CSS 文件 -->
+  <link href="https://apps.alyjs.cn/libs/f402b711af41be4c26c9742c814c6faa.js" rel="stylesheet">
+  <link href="https://apps.bdimg.com/libs/bootstrap/3.3.4/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://apps.bdimg.com/libs/fontawesome/4.4.0/css/font-awesome.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f5f7fb;
+            --card: #ffffff;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --border: #e5e7eb;
+            --shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+        }
+
+        * { box-sizing: border-box; }
+
+        html, body { min-height: 100%; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+            color: var(--text);
+            background:
+                radial-gradient(circle at 12% 8%, rgba(37, 99, 235, 0.08), transparent 26%),
+                radial-gradient(circle at 88% 0%, rgba(99, 102, 241, 0.08), transparent 28%),
+                var(--bg);
+            display: flex;
+            padding: 36px 18px 22px;
+        }
+
+        .wrap {
+            width: 100%;
+            max-width: 880px;
+            margin: 0 auto;
+            min-height: calc(100vh - 58px);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 32px;
+            padding-top: 8px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: #e0e7ff;
+            color: #3730a3;
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            font-size: 34px;
+            letter-spacing: -0.5px;
+        }
+
+        .lead {
+            max-width: 680px;
+            margin: 0 auto;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 22px;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        .card h2 {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 0 0 12px;
+            font-size: 16px;
+            color: var(--primary);
+        }
+
+        .card h2::before {
+            content: "";
+            width: 4px;
+            height: 16px;
+            border-radius: 4px;
+            background: var(--primary);
+        }
+
+        .card p {
+            margin: 0 0 12px;
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        pre {
+            margin: 0;
+            padding: 12px;
+            border-radius: 10px;
+            background: #0f172a;
+            color: #e5e7eb;
+            font-size: 12px;
+            line-height: 1.6;
+            overflow-x: auto;
+        }
+
+        .wide h2 { margin-bottom: 16px; }
+
+        .status {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .status div {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px;
+            border-radius: 10px;
+            background: #f9fafb;
+            font-size: 14px;
+        }
+
+        .status strong {
+            flex: 0 0 auto;
+            width: 28px;
+            height: 28px;
+            display: grid;
+            place-items: center;
+            border-radius: 8px;
+            background: var(--primary);
+            color: #fff;
+            font-size: 13px;
+        }
+
+        .status div:nth-child(2) strong { background: #f59e0b; }
+        .status div:nth-child(3) strong { background: #6366f1; }
+        .status div:nth-child(4) strong { background: #ef4444; }
+
+        .status span { color: var(--muted); }
+
+        .site-footer {
+            margin-top: 0;
+            padding: 24px 0 6px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.9;
+        }
+
+        .site-footer a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .site-footer a:hover { color: var(--primary-dark); }
+
+        .beian {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .beian .sep {
+            width: 1px;
+            height: 12px;
+            background: var(--border);
+        }
+
+        .note {
+            margin-top: 6px;
+            color: #9ca3af;
+        }
+
+        @media (max-width: 760px) {
+            body { padding: 24px 14px 16px; }
+            .wrap { min-height: calc(100vh - 40px); }
+            .grid, .status { grid-template-columns: 1fr; }
+            h1 { font-size: 28px; }
+            .beian .sep { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <main class="wrap">
+        <div class="content">
+        <section class="hero">
+            <div class="badge">Debian 11 · PHP 7.4 · MySQL 5.7</div>
+            <h1>GitHub 仓库自动创建</h1>
+            <p class="lead">按倒序读取 gh_ask 中待处理记录，通过 GitHub API 创建仓库，成功后自动更新状态。</p>
+        </section>
+
+        <section class="grid">
+            <article class="card">
+                <h2>01 启动脚本</h2>
+                <p>进入目录后赋予执行权限并运行：</p>
+                <pre><code>chmod +x loop_create_repo.sh
+./loop_create_repo.sh</code></pre>
+            </article>
+
+            <article class="card">
+                <h2>02 后台运行</h2>
+                <p>需要长期运行时，可使用 nohup：</p>
+                <pre><code>nohup ./loop_create_repo.sh \
+&gt;&gt; run.log 2&gt;&amp;1 &amp;</code></pre>
+            </article>
+
+            <article class="card">
+                <h2>03 查看日志</h2>
+                <p>运行日志会写入 run.log，可实时查看：</p>
+                <pre><code>tail -f run.log</code></pre>
+            </article>
+        </section>
+
+        <section class="card wide">
+            <h2>运行状态</h2>
+            <div class="status">
+                <div><strong>0</strong><span>创建成功，1 秒后继续</span></div>
+                <div><strong>2</strong><span>API 错误，35 分钟后继续</span></div>
+                <div><strong>3</strong><span>暂无待处理记录，10 秒后继续</span></div>
+                <div><strong>1</strong><span>其他错误，60 秒后继续</span></div>
+            </div>
+        </section>
+        </div>
+
+        <footer class="site-footer">
+            <div class="note">© 2026 侏罗纪. All Rights Reserved. </div>
+            <div class="beian">
+                <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">鲁ICP备2025144109号-7</a>
+                <span class="sep"></span>
+                <a href="http://www.beian.gov.cn/portal/registerSystemInfo" target="_blank" rel="noopener">鲁公网安备37130202372909号</a>
+            </div>
+        </footer>
+    </main>
+  <script src="https://apps.alyjs.com/libs/jquery/2.1.4/jquery.min.js"></script>
+  <script src="https://apps.alyjs.com/libs/bootstrap/3.3.4/js/bootstrap.min.js"></script>
+</body>
+</html>
